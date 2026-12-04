@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-04",
+ "tracked": 2088,
+ "universe": 2317,
+ "stage_counts": {
+  "1": 98,
+  "2": 486,
+  "3": 750,
+  "4": 773
+ },
+ "stage2": 486,
+ "candidates": 285,
+ "entered_stage2": [
+  "BSE:HOCL",
+  "BSE:RESONANCE",
+  "NSE:5PAISA",
+  "NSE:AGARWALTUF",
+  "NSE:CYIENT",
+  "NSE:DEVYANI",
+  "NSE:INDOCO",
+  "NSE:KAMDHENU",
+  "NSE:KROSS",
+  "NSE:LOWVOL1",
+  "NSE:MAXHEALTH",
+  "NSE:PCJEWELLER",
+  "NSE:PNBHOUSING",
+  "NSE:RANEHOLDIN",
+  "NSE:SAKAR",
+  "NSE:WESTLIFE"
+ ],
+ "exited_stage2": [
+  "BSE:ACEMEN",
+  "NSE:AFIL",
+  "NSE:AGIIL",
+  "NSE:AHCL",
+  "NSE:ASHIKAG",
+  "NSE:CHEMICAL",
+  "NSE:CYIENTDLM",
+  "NSE:DIXON",
+  "NSE:DOLPHIN",
+  "NSE:FOSECOIND",
+  "NSE:GALAPREC",
+  "NSE:GMRAIRPORT",
+  "NSE:GODREJPROP",
+  "NSE:GRANULES",
+  "NSE:GUFICBIO",
+  "NSE:HNDFDS",
+  "NSE:KAJARIACER",
+  "NSE:KECL",
+  "NSE:KIMS",
+  "NSE:MWL",
+  "NSE:POWERINDIA",
+  "NSE:SKIPPER",
+  "NSE:SKYGOLD",
+  "NSE:TIRUPATIFL",
+  "NSE:VINSYS"
+ ],
+ "rs_gainers_week": [
+  {
+   "key": "NSE:KITEX",
+   "change": 66.0
+  },
+  {
+   "key": "BSE:SUNSKY",
+   "change": 47.0
+  },
+  {
+   "key": "NSE:VMARCIND",
+   "change": 44.0
+  },
+  {
+   "key": "NSE:SAWALIYA",
+   "change": 43.0
+  },
+  {
+   "key": "NSE:SACHEEROME",
+   "change": 38.0
+  },
+  {
+   "key": "NSE:THOMASCOTT",
+   "change": 35.0
+  },
+  {
+   "key": "NSE:WEBELSOLAR",
+   "change": 33.0
+  },
+  {
+   "key": "NSE:SATKARTAR",
+   "change": 32.0
+  },
+  {
+   "key": "NSE:TPLPLASTEH",
+   "change": 30.0
+  },
+  {
+   "key": "BSE:CCDL",
+   "change": 28.0
+  },
+  {
+   "key": "NSE:NARMADA",
+   "change": 27.0
+  },
+  {
+   "key": "NSE:CARRARO",
+   "change": 27.0
+  },
+  {
+   "key": "NSE:SUKHJITS",
+   "change": 26.0
+  },
+  {
+   "key": "NSE:BGRENERGY",
+   "change": 26.0
+  },
+  {
+   "key": "NSE:HUBTOWN",
+   "change": 25.0
+  }
+ ],
+ "rs_losers_week": [
+  {
+   "key": "NSE:TECHM",
+   "change": -76.0
+  },
+  {
+   "key": "BSE:MOBAVENUE",
+   "change": -36.0
+  },
+  {
+   "key": "BSE:META",
+   "change": -35.0
+  },
+  {
+   "key": "NSE:ASIANHOTNR",
+   "change": -31.0
+  },
+  {
+   "key": "BSE:AAYUSH",
+   "change": -30.0
+  },
+  {
+   "key": "NSE:EMKAY",
+   "change": -29.0
+  },
+  {
+   "key": "BSE:KESARPE",
+   "change": -26.0
+  },
+  {
+   "key": "NSE:PGINVIT",
+   "change": -26.0
+  },
+  {
+   "key": "NSE:IIFL",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:NORTHARC",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:KRYSTAL",
+   "change": -22.0
+  },
+  {
+   "key": "BSE:UNIFIED",
+   "change": -20.0
+  },
+  {
+   "key": "BSE:EVEXIA",
+   "change": -20.0
+  },
+  {
+   "key": "NSE:ONEGLOBAL",
+   "change": -20.0
+  },
+  {
+   "key": "BSE:WORKMATES",
+   "change": -19.0
+  }
+ ],
+ "groups": {
+  "sector_12m": 22,
+  "sector_3m": 22,
+  "industry_12m": 58,
+  "industry_3m": 58,
+  "basic_industry_12m": 180,
+  "basic_industry_3m": 180
+ }
+}
