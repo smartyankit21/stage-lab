@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-11",
+ "tracked": 2080,
+ "universe": 2319,
+ "stage_counts": {
+  "1": 77,
+  "2": 537,
+  "3": 699,
+  "4": 782
+ },
+ "stage2": 537,
+ "candidates": 251,
+ "entered_stage2": [
+  "BSE:AMIC",
+  "BSE:CONTICON",
+  "BSE:EASTINDIA",
+  "NSE:ACSTECH",
+  "NSE:AFIL",
+  "NSE:ASAHISONG",
+  "NSE:ASIANHOTNR",
+  "NSE:ASIANPAINT",
+  "NSE:ASTERDM",
+  "NSE:CEIGALL",
+  "NSE:CGCL",
+  "NSE:ENDURANCE",
+  "NSE:EQUAL50ADD",
+  "NSE:ETHOSLTD",
+  "NSE:EXCELINDUS",
+  "NSE:GODREJPROP",
+  "NSE:GROWWNIFTY",
+  "NSE:HDFCGROWTH",
+  "NSE:INDIGOPNTS",
+  "NSE:LOTUSDEV",
+  "NSE:PTCIL",
+  "NSE:SALSTEEL",
+  "NSE:SAREGAMA",
+  "NSE:SENSEXETF",
+  "NSE:SMARTWORKS",
+  "NSE:SOLARA",
+  "NSE:SUPRAJIT",
+  "NSE:TINNARUBR",
+  "NSE:VEEFIN"
+ ],
+ "exited_stage2": [
+  "BSE:REGENCY",
+  "NSE:COCKERILL",
+  "NSE:CUBEXTUB",
+  "NSE:DELTACORP",
+  "NSE:ESCONET",
+  "NSE:FEDERALBNK",
+  "NSE:FRESHARA",
+  "NSE:HESTERBIO",
+  "NSE:MANGLMCEM",
+  "NSE:MUKKA",
+  "NSE:NDLVENTURE",
+  "NSE:NEPHROPLUS",
+  "NSE:NPST",
+  "NSE:PRECOT",
+  "NSE:PROTEAN",
+  "NSE:PUSHPA",
+  "NSE:SJLOGISTIC",
+  "NSE:SPAL",
+  "NSE:SUDARSCHEM",
+  "NSE:TATVA",
+  "NSE:TFCILTD",
+  "NSE:VADILALIND"
+ ],
+ "rs_gainers_week": [
+  {
+   "key": "NSE:HEGAM",
+   "change": 65.0
+  },
+  {
+   "key": "NSE:QUICKHEAL",
+   "change": 50.0
+  },
+  {
+   "key": "NSE:IVALUE",
+   "change": 41.0
+  },
+  {
+   "key": "BSE:CONTICON",
+   "change": 40.0
+  },
+  {
+   "key": "NSE:HPL",
+   "change": 37.0
+  },
+  {
+   "key": "NSE:VINYLINDIA",
+   "change": 36.0
+  },
+  {
+   "key": "NSE:DCW",
+   "change": 33.0
+  },
+  {
+   "key": "NSE:GOKEX",
+   "change": 32.0
+  },
+  {
+   "key": "NSE:EMUDHRA",
+   "change": 32.0
+  },
+  {
+   "key": "NSE:PANORAMA",
+   "change": 28.0
+  },
+  {
+   "key": "NSE:GICL",
+   "change": 28.0
+  },
+  {
+   "key": "NSE:SAKSOFT",
+   "change": 25.0
+  },
+  {
+   "key": "NSE:MCLOUD",
+   "change": 25.0
+  },
+  {
+   "key": "NSE:STALLION",
+   "change": 24.0
+  },
+  {
+   "key": "NSE:TECHD",
+   "change": 24.0
+  }
+ ],
+ "rs_losers_week": [
+  {
+   "key": "NSE:PSRAJ",
+   "change": -61.0
+  },
+  {
+   "key": "NSE:VMARCIND",
+   "change": -43.0
+  },
+  {
+   "key": "NSE:SAWALIYA",
+   "change": -37.0
+  },
+  {
+   "key": "NSE:NARMADA",
+   "change": -32.0
+  },
+  {
+   "key": "BSE:CNCRD",
+   "change": -32.0
+  },
+  {
+   "key": "NSE:TARC",
+   "change": -29.0
+  },
+  {
+   "key": "BSE:WORKMATES",
+   "change": -26.0
+  },
+  {
+   "key": "BSE:EVEXIA",
+   "change": -26.0
+  },
+  {
+   "key": "NSE:JAMNAAUTO",
+   "change": -25.0
+  },
+  {
+   "key": "NSE:JAYESH",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:HDFCSILVER",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:MOSILVER",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:SILVERCASE",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:SILVER360",
+   "change": -22.0
+  },
+  {
+   "key": "NSE:SILVERAG",
+   "change": -22.0
+  }
+ ],
+ "groups": {
+  "sector_12m": 22,
+  "sector_3m": 22,
+  "industry_12m": 58,
+  "industry_3m": 58,
+  "basic_industry_12m": 180,
+  "basic_industry_3m": 180
+ }
+}
