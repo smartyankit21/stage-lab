@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-18",
+ "tracked": 2046,
+ "universe": 2296,
+ "stage_counts": {
+  "1": 63,
+  "2": 531,
+  "3": 649,
+  "4": 813
+ },
+ "stage2": 531,
+ "candidates": 204,
+ "entered_stage2": [
+  "BSE:RNITAI",
+  "NSE:AEROENTER",
+  "NSE:ALIVUS",
+  "NSE:ALPHA",
+  "NSE:APARINDS",
+  "NSE:BAJAJHCARE",
+  "NSE:BHARATSE",
+  "NSE:BRAHMINFRA",
+  "NSE:CEIGALL",
+  "NSE:CUPID",
+  "NSE:ECOLINE",
+  "NSE:ELM250",
+  "NSE:EXCELINDUS",
+  "NSE:GRASIM",
+  "NSE:INDSWFTLAB",
+  "NSE:JYOTIRES",
+  "NSE:KMEW",
+  "NSE:KOHINOOR",
+  "NSE:NPST",
+  "NSE:NRAIL",
+  "NSE:OLIL",
+  "NSE:PARTH",
+  "NSE:SAKAR",
+  "NSE:SATIN",
+  "NSE:SBINIFTY50",
+  "NSE:SIGACHI",
+  "NSE:SMARTWORKS",
+  "NSE:SUDARSCHEM",
+  "NSE:TATVA",
+  "NSE:TIMETECHNO"
+ ],
+ "exited_stage2": [
+  "BSE:CTL",
+  "BSE:SOBME",
+  "NSE:ARHAM",
+  "NSE:ASKAUTOLTD",
+  "NSE:AURUM",
+  "NSE:IPCALAB",
+  "NSE:NAHARSPING",
+  "NSE:ORIENTELEC",
+  "NSE:PRIMESECU",
+  "NSE:QUESS",
+  "NSE:SAREGAMA",
+  "NSE:SIEMENS",
+  "NSE:SSWL",
+  "NSE:STYLAMIND",
+  "NSE:TATACOMM",
+  "NSE:TFCILTD",
+  "NSE:WEWORK"
+ ],
+ "rs_gainers_week": [
+  {
+   "key": "NSE:BAJAJHCARE",
+   "change": 50.0
+  },
+  {
+   "key": "NSE:BLS",
+   "change": 43.0
+  },
+  {
+   "key": "NSE:XPROINDIA",
+   "change": 37.0
+  },
+  {
+   "key": "NSE:MIRZAINT",
+   "change": 37.0
+  },
+  {
+   "key": "BSE:SATTRIX",
+   "change": 34.0
+  },
+  {
+   "key": "NSE:VGINFOTECH",
+   "change": 33.0
+  },
+  {
+   "key": "NSE:POLYMED",
+   "change": 32.0
+  },
+  {
+   "key": "NSE:SUDARSHAN",
+   "change": 30.0
+  },
+  {
+   "key": "NSE:SPAL",
+   "change": 29.0
+  },
+  {
+   "key": "NSE:PANORAMA",
+   "change": 29.0
+  },
+  {
+   "key": "NSE:HLEGLAS",
+   "change": 28.0
+  },
+  {
+   "key": "NSE:JAIBALAJI",
+   "change": 27.0
+  },
+  {
+   "key": "NSE:APEX",
+   "change": 27.0
+  },
+  {
+   "key": "NSE:DOMS",
+   "change": 26.0
+  },
+  {
+   "key": "NSE:EMKAY",
+   "change": 25.0
+  }
+ ],
+ "rs_losers_week": [
+  {
+   "key": "BSE:SOBME",
+   "change": -89.0
+  },
+  {
+   "key": "NSE:AHCL",
+   "change": -46.0
+  },
+  {
+   "key": "NSE:SHETHJI",
+   "change": -41.0
+  },
+  {
+   "key": "BSE:SHISHIND",
+   "change": -33.0
+  },
+  {
+   "key": "NSE:TATACHEM",
+   "change": -31.0
+  },
+  {
+   "key": "BSE:NWIL",
+   "change": -31.0
+  },
+  {
+   "key": "NSE:KAVDEFENCE",
+   "change": -25.0
+  },
+  {
+   "key": "NSE:DOLATALGO",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:KOTYARK",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:SATKARTAR",
+   "change": -22.0
+  },
+  {
+   "key": "NSE:SMLMAH",
+   "change": -22.0
+  },
+  {
+   "key": "NSE:PFOCUS",
+   "change": -21.0
+  },
+  {
+   "key": "NSE:UNITECH",
+   "change": -21.0
+  },
+  {
+   "key": "NSE:RAPPID",
+   "change": -20.0
+  },
+  {
+   "key": "NSE:RBZJEWEL",
+   "change": -20.0
+  }
+ ],
+ "groups": {
+  "sector_12m": 22,
+  "sector_3m": 22,
+  "industry_12m": 58,
+  "industry_3m": 58,
+  "basic_industry_12m": 180,
+  "basic_industry_3m": 180
+ }
+}
