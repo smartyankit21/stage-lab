@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-24",
+ "tracked": 2028,
+ "universe": 2279,
+ "stage_counts": {
+  "1": 58,
+  "2": 433,
+  "3": 707,
+  "4": 839
+ },
+ "stage2": 433,
+ "candidates": 173,
+ "entered_stage2": [
+  "BSE:REGENCY",
+  "BSE:VALIANT",
+  "NSE:AEROFLEX",
+  "NSE:ARHAM",
+  "NSE:BSE500IETF",
+  "NSE:DPABHUSHAN",
+  "NSE:HCG",
+  "NSE:INDOCO",
+  "NSE:KABRAEXTRU",
+  "NSE:LICHSGFIN",
+  "NSE:NEPHROPLUS",
+  "NSE:NGLFINE",
+  "NSE:REGAAL",
+  "NSE:SHERA",
+  "NSE:SIGACHI",
+  "NSE:TATVA",
+  "NSE:TINNARUBR",
+  "NSE:VENUSPIPES"
+ ],
+ "exited_stage2": [
+  "BSE:YASHHV",
+  "NSE:AEQUS",
+  "NSE:ARROWGREEN",
+  "NSE:ASKAUTOLTD",
+  "NSE:BOSCHLTD",
+  "NSE:CDSL",
+  "NSE:CONSOFINVT",
+  "NSE:ENRIN",
+  "NSE:FERMENTA",
+  "NSE:GESHIP",
+  "NSE:HDFCNEXT50",
+  "NSE:HDFCNIFTY",
+  "NSE:IDFCFIRSTB",
+  "NSE:INDIGO",
+  "NSE:INNOMET",
+  "NSE:IT",
+  "NSE:JYOTIRES",
+  "NSE:KAPSTON",
+  "NSE:MAWANASUG",
+  "NSE:MIDCAP",
+  "NSE:NECCLTD",
+  "NSE:NIFTYAXIS",
+  "NSE:NIFTYETF",
+  "NSE:OBEROIRLTY",
+  "NSE:PATELRMART",
+  "NSE:PENIND",
+  "NSE:PERSISTENT",
+  "NSE:ROLEXRINGS",
+  "NSE:SBINEXT50",
+  "NSE:SENSEXETF",
+  "NSE:SHALPAINTS",
+  "NSE:SIGMAADV",
+  "NSE:SJS",
+  "NSE:SML100CASE",
+  "NSE:SPORTKING",
+  "NSE:TI",
+  "NSE:TIMEX",
+  "NSE:TNIDETF"
+ ],
+ "rs_gainers_week": [
+  {
+   "key": "BSE:EVEXIA",
+   "change": 40.0
+  },
+  {
+   "key": "NSE:KHADIM",
+   "change": 33.0
+  },
+  {
+   "key": "NSE:JSWHL",
+   "change": 28.0
+  },
+  {
+   "key": "NSE:POLYMED",
+   "change": 27.0
+  },
+  {
+   "key": "NSE:SJVN",
+   "change": 25.0
+  },
+  {
+   "key": "NSE:BBL",
+   "change": 24.0
+  },
+  {
+   "key": "BSE:GKL",
+   "change": 23.0
+  },
+  {
+   "key": "NSE:JUBLINGREA",
+   "change": 23.0
+  },
+  {
+   "key": "NSE:MEGATHERM",
+   "change": 23.0
+  },
+  {
+   "key": "NSE:LUMAXIND",
+   "change": 22.0
+  },
+  {
+   "key": "NSE:SANSTAR",
+   "change": 22.0
+  },
+  {
+   "key": "NSE:KSCL",
+   "change": 21.0
+  },
+  {
+   "key": "NSE:JAGSNPHARM",
+   "change": 21.0
+  },
+  {
+   "key": "NSE:YESBANK",
+   "change": 20.0
+  },
+  {
+   "key": "NSE:SRD",
+   "change": 19.0
+  }
+ ],
+ "rs_losers_week": [
+  {
+   "key": "BSE:SOBME",
+   "change": -93.0
+  },
+  {
+   "key": "NSE:HUBTOWN",
+   "change": -70.0
+  },
+  {
+   "key": "NSE:ABINFRA",
+   "change": -66.0
+  },
+  {
+   "key": "NSE:MARSONS",
+   "change": -64.0
+  },
+  {
+   "key": "NSE:AGIIL",
+   "change": -62.0
+  },
+  {
+   "key": "NSE:MIRZAINT",
+   "change": -42.0
+  },
+  {
+   "key": "NSE:COMSYN",
+   "change": -38.0
+  },
+  {
+   "key": "NSE:LIBERTSHOE",
+   "change": -33.0
+  },
+  {
+   "key": "BSE:NISUS",
+   "change": -31.0
+  },
+  {
+   "key": "NSE:SMCGLOBAL",
+   "change": -29.0
+  },
+  {
+   "key": "NSE:MOS",
+   "change": -28.0
+  },
+  {
+   "key": "NSE:MANAKCOAT",
+   "change": -28.0
+  },
+  {
+   "key": "NSE:INA",
+   "change": -27.0
+  },
+  {
+   "key": "NSE:ARIHANTCAP",
+   "change": -27.0
+  },
+  {
+   "key": "NSE:ADVANCE",
+   "change": -27.0
+  }
+ ],
+ "groups": {
+  "sector_12m": 22,
+  "sector_3m": 22,
+  "industry_12m": 58,
+  "industry_3m": 58,
+  "basic_industry_12m": 180,
+  "basic_industry_3m": 180
+ }
+}
