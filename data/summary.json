@@ -1,0 +1,200 @@
+{
+ "date": "2027-01-01",
+ "tracked": 2015,
+ "universe": 2249,
+ "stage_counts": {
+  "1": 69,
+  "2": 381,
+  "3": 731,
+  "4": 836
+ },
+ "stage2": 381,
+ "candidates": 166,
+ "entered_stage2": [
+  "BSE:QLL",
+  "BSE:REGENCY",
+  "BSE:SENSEXBEES",
+  "NSE:ACSTECH",
+  "NSE:ALEMBICLTD",
+  "NSE:AMBALALSA",
+  "NSE:ARTEMISMED",
+  "NSE:ASHIKAG",
+  "NSE:BANKINDIA",
+  "NSE:BLUEWATER",
+  "NSE:CHOLAFIN",
+  "NSE:FILATEX",
+  "NSE:GNA",
+  "NSE:GRASIM",
+  "NSE:HMAAGRO",
+  "NSE:IDFCFIRSTB",
+  "NSE:MOMID100",
+  "NSE:MONIFTY500",
+  "NSE:NECCLTD",
+  "NSE:NIRLON",
+  "NSE:OLIL",
+  "NSE:SACHEEROME",
+  "NSE:SJS",
+  "NSE:SPORTKING",
+  "NSE:SSWL",
+  "NSE:SURAKSHA",
+  "NSE:TTKHLTCARE",
+  "NSE:TVSMOTOR",
+  "NSE:UYFINCORP",
+  "NSE:VINSYS"
+ ],
+ "exited_stage2": [
+  "NSE:CGCL",
+  "NSE:DELHIVERY",
+  "NSE:HCLTECH",
+  "NSE:HDFCPSUBK",
+  "NSE:IDEAFORGE",
+  "NSE:INDIGO",
+  "NSE:IT",
+  "NSE:JSWCEMENT",
+  "NSE:KALYANIFRG",
+  "NSE:KMEW",
+  "NSE:LALPATHLAB",
+  "NSE:MANAKSTEEL",
+  "NSE:MARKOLINES",
+  "NSE:MOTHERSON",
+  "NSE:MTARTECH",
+  "NSE:NEPHROPLUS",
+  "NSE:OBSCP",
+  "NSE:PNBGILTS",
+  "NSE:PSUBANKADD",
+  "NSE:SBINEXT50",
+  "NSE:VENUSPIPES"
+ ],
+ "rs_gainers_week": [
+  {
+   "key": "BSE:METAINFO",
+   "change": 56.0
+  },
+  {
+   "key": "BSE:EVEXIA",
+   "change": 39.0
+  },
+  {
+   "key": "NSE:POLICYBZR",
+   "change": 38.0
+  },
+  {
+   "key": "NSE:METROPOLIS",
+   "change": 33.0
+  },
+  {
+   "key": "NSE:EMAMILTD",
+   "change": 29.0
+  },
+  {
+   "key": "BSE:CIANAGRO",
+   "change": 26.0
+  },
+  {
+   "key": "NSE:KALAMANDIR",
+   "change": 25.0
+  },
+  {
+   "key": "NSE:MOS",
+   "change": 24.0
+  },
+  {
+   "key": "NSE:SYSTMTXC",
+   "change": 24.0
+  },
+  {
+   "key": "NSE:ONMOBILE",
+   "change": 23.0
+  },
+  {
+   "key": "BSE:TPINDIA",
+   "change": 23.0
+  },
+  {
+   "key": "NSE:JPOLYINVST",
+   "change": 23.0
+  },
+  {
+   "key": "NSE:ZOTA",
+   "change": 22.0
+  },
+  {
+   "key": "NSE:EMUDHRA",
+   "change": 22.0
+  },
+  {
+   "key": "NSE:RAMCOSYS",
+   "change": 20.0
+  }
+ ],
+ "rs_losers_week": [
+  {
+   "key": "NSE:GCSL",
+   "change": -52.0
+  },
+  {
+   "key": "NSE:ONEPOINT",
+   "change": -50.0
+  },
+  {
+   "key": "NSE:COMSYN",
+   "change": -35.0
+  },
+  {
+   "key": "NSE:SAWALIYA",
+   "change": -35.0
+  },
+  {
+   "key": "NSE:SHRINGARMS",
+   "change": -29.0
+  },
+  {
+   "key": "NSE:ONIXSOLAR",
+   "change": -29.0
+  },
+  {
+   "key": "NSE:OMAXE",
+   "change": -25.0
+  },
+  {
+   "key": "NSE:TFCILTD",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:AGIIL",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:LIKHITHA",
+   "change": -24.0
+  },
+  {
+   "key": "NSE:MARSONS",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:KRISHCA",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:ENCOMPAS",
+   "change": -23.0
+  },
+  {
+   "key": "NSE:AVANTEL",
+   "change": -22.0
+  },
+  {
+   "key": "BSE:ACEMEN",
+   "change": -22.0
+  }
+ ],
+ "groups": {
+  "sector_12m": 22,
+  "sector_3m": 22,
+  "industry_12m": 58,
+  "industry_3m": 58,
+  "basic_industry_12m": 180,
+  "basic_industry_3m": 180
+ }
+}
